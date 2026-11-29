@@ -1,5 +1,7 @@
 [![DOI](https://zenodo.org/badge/1177145798.svg)](https://doi.org/10.5281/zenodo.18928042)
 
+> **A revised version of this paper is available.** [**The Unit Economics of AI FinOps: Cost per successful outcome in published cases**](refresh/C_Draft_v2.0.md) ([PDF](refresh/AI_FinOps_Unit_Economics_v2.0.pdf)), Version 2.0, December 2026, withdraws several claims below that could not be sourced and replaces the argument with a decomposition of cost per successful outcome drawn from public engineering accounts. See [`SUPERSEDED.md`](SUPERSEDED.md) for what changed. The March 2026 paper below is kept for the record.
+
 # AI FinOps: Why Cloud Financial Governance Fails for Intelligent Systems — and a Framework for What Replaces It
 
 **Author:** Sathiyan Kutty  
